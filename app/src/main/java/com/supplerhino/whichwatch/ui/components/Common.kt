@@ -615,11 +615,13 @@ fun WatchTile(
                 }
             }
             Spacer(Modifier.width(8.dp))
+            // Fixed two-line slot so every Today tile keeps the same height.
             Text(
                 text = watch.name,
                 style = WWType.title,
                 color = ink,
-                maxLines = 3,
+                minLines = 2,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.weight(1f),
             )
@@ -682,12 +684,15 @@ fun WatchCard(
             size = 100.dp,
         )
         Spacer(Modifier.height(7.dp))
+        // Fixed two-line name and meta slots keep every card the same height
+        // regardless of name or type length, so the grid gaps stay even.
         Text(
             text = watch.name,
             style = WWType.title,
             color = c.ink,
             textAlign = TextAlign.Center,
-            maxLines = 3,
+            minLines = 2,
+            maxLines = 2,
             overflow = TextOverflow.Ellipsis,
         )
         Spacer(Modifier.height(4.dp))
@@ -696,6 +701,7 @@ fun WatchCard(
             style = WWType.labelSmall,
             color = c.meta,
             textAlign = TextAlign.Center,
+            minLines = 2,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
         )
