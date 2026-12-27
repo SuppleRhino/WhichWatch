@@ -1,0 +1,116 @@
+﻿/* Direction A â€” Deep Petrol: deep teal instrument panel, mint lume, gold action, plum sell prompt. Type: Module 7. */
+body.dir-a { background: #071B23; color: #CAF7E2; font-family: 'M PLUS 1', sans-serif; }
+.dir-a .board-head .bh-tag { font: 400 10px/1 'Departure Mono'; letter-spacing: .6px; text-transform: uppercase; color: #58B09C; }
+.dir-a .bh-l h1 { font: 800 44px/1 'M PLUS 1'; color: #CAF7E2; letter-spacing: -.025em; }
+.dir-a .bh-note { font: 400 14px/1.55 'M PLUS 1'; color: #A9D6CE; text-align: right; }
+.dir-a .phone-wrap figcaption { font: 400 10px/1.4 'Departure Mono'; color: #9CC7C2; letter-spacing: .1px; text-transform: uppercase; }
+.dir-a .board-foot { font: 400 10px/1.5 'Departure Mono'; color: #6FA3A6; letter-spacing: .05em; }
+
+/* screen */
+.dir-a .screen { background: #114B5F; color: #CAF7E2; font-family: 'M PLUS 1', sans-serif;
+  --bezel-color: rgba(202, 247, 226, .55); --mark-edge: #CAF7E2;
+  --bar-on: #FCBF49; --bar-off: #0C3443;
+  --reg-bg: #0C3443; --reg-edge: rgba(202, 247, 226, .55); --reg-ink: #CAF7E2; --reg-off: rgba(202, 247, 226, .16); --reg-on: #FCBF49; }
+.dir-a .statusbar { color: #CAF7E2; font: 700 12.5px 'M PLUS 1'; }
+.dir-a .appbar { border-bottom: 1px solid rgba(202, 247, 226, .2); padding-bottom: 11px; }
+.dir-a .brand-mark svg { display: block; }
+.dir-a .brand-word { font: 400 19px 'Michroma'; letter-spacing: 0; color: #F1FFFA; }
+.dir-a .brand-word .accent, .dir-a .wordmark .accent { color: #FCBF49; }
+.dir-a .icon-btn { color: #CAF7E2; }
+.dir-a .content { padding-top: 13px; }
+.dir-a .date-line { margin: 0 0 8px; font: 400 10px 'Departure Mono'; letter-spacing: .7px; text-transform: uppercase; color: #FCBF49; }
+.dir-a .h1 { font: 800 32px/1.05 'M PLUS 1'; color: #F1FFFA; letter-spacing: -.022em; }
+.dir-a .lede { margin: 9px 0 0; font: 400 14px/1.45 'M PLUS 1'; color: #BFE8DE; max-width: 320px; }
+
+.dir-a .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.dir-a .tile { --tile-bg: #0C3443; --tile-edge: rgba(202, 247, 226, .55); --tile-ink: #F1FFFA;
+  --bezel-color: rgba(202, 247, 226, .6); --mark-edge: #CAF7E2; --lcd-bg: #082630; --lcd-ink: #FCBF49;
+  --badge-bg: #FCBF49; --badge-ink: #114B5F; }
+.dir-a .tile.sel { --tile-bg: #0B2B38; --tile-edge: #FCBF49; --tile-ink: #FFFFFF;
+  --bezel-color: #FCBF49; --mark-edge: #CAF7E2; --lcd-bg: #FCBF49; --lcd-ink: #114B5F; }
+
+.dir-a .foot { flex: none; padding: 10px 20px 20px; display: flex; flex-direction: column; gap: 11px; border-top: 1px solid rgba(202, 247, 226, .16); }
+.dir-a .cta { background: #FCBF49; color: #0B222B; border-radius: 9px; font: 700 15.5px 'M PLUS 1'; letter-spacing: .01em; }
+.dir-a .skip { font: 500 13px 'M PLUS 1'; color: #CAF7E2; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(202, 247, 226, .5); }
+
+/* collection */
+.dir-a .page-head .h1 { font-size: 31px; }
+.dir-a .count { font: 400 10px 'Departure Mono'; letter-spacing: .4px; text-transform: uppercase; color: #A9D6CE; }
+.dir-a .add-btn { background: #FCBF49; color: #0B222B; }
+.dir-a .search { display: flex; align-items: center; gap: 9px; height: 44px; padding: 0 12px; margin-top: 12px; background: #0C3443; border: 1px solid rgba(202, 247, 226, .55); border-radius: 8px; color: #A9D6CE; font: 400 14px 'M PLUS 1'; }
+.dir-a .search svg { width: 17px; height: 17px; color: #58B09C; }
+.dir-a .chips { display: flex; flex-wrap: wrap; gap: 6px 7px; margin-top: 10px; }
+.dir-a .chip-f { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 12px; border-radius: 6px; border: 1px solid rgba(202, 247, 226, .55); font: 400 10px 'Departure Mono'; letter-spacing: .2px; text-transform: uppercase; color: #CAF7E2; }
+.dir-a .chip-f.on { background: #CAF7E2; color: #114B5F; border-color: #CAF7E2; }
+.dir-a .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin-top: 13px; }
+.dir-a .card { --card-bg: #0C3443; --card-edge: rgba(202, 247, 226, .55); --card-bw: 1px; --disc-bg: #114B5F; --disc-ink: #CAF7E2; --bezel-color: rgba(202, 247, 226, .6); --mark-edge: #CAF7E2; }
+.dir-a .card-name { margin-top: 0; font: 700 15px/1.1 'M PLUS 1'; color: #F1FFFA; letter-spacing: -.01em; }
+.dir-a .card-meta { margin-top: 4px; font: 400 10px/1.3 'Departure Mono'; letter-spacing: .1px; text-transform: uppercase; color: #8FC2BA; }
+
+/* summary */
+.dir-a .range { font: 400 10px 'Departure Mono'; letter-spacing: .3px; text-transform: uppercase; color: #A9D6CE; }
+.dir-a .periods { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 12px; border: 1px solid rgba(202, 247, 226, .55); border-radius: 8px; overflow: hidden; background: #0C3443; }
+.dir-a .period { display: flex; align-items: center; justify-content: center; min-height: 44px; text-align: center; padding: 0; font: 700 11.5px 'M PLUS 1'; color: #CAF7E2; border-left: 1px solid rgba(202, 247, 226, .32); }
+.dir-a .period:first-child { border-left: 0; }
+.dir-a .period.on { background: #FCBF49; color: #114B5F; }
+.dir-a .stats { display: grid; grid-template-columns: 1fr 1.1fr 1.3fr; align-items: end; margin-top: 9px; padding: 9px 0 8px; border-top: 1px solid rgba(202, 247, 226, .2); border-bottom: 1px solid rgba(202, 247, 226, .2); }
+.dir-a .stat { padding: 0 10px; border-left: 1px solid rgba(202, 247, 226, .2); display: flex; flex-direction: column; gap: 4px; }
+.dir-a .stat:first-child { border-left: 0; padding-left: 0; }
+.dir-a .stat-n { font: 700 28px/0.9 'DSEG7 Classic'; color: #F1FFFA; }
+.dir-a .stat-n .of { font: 700 13px 'M PLUS 1'; color: #FCBF49; letter-spacing: 0; }
+.dir-a .stat-l { font: 400 10px/1.25 'Departure Mono'; letter-spacing: .2px; text-transform: uppercase; color: #A9D6CE; }
+.dir-a .sect-head { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; }
+.dir-a .sect-head h2, .dir-a .sect-head h3 { margin: 0; font: 800 19px/1 'M PLUS 1'; color: #F1FFFA; letter-spacing: -.015em; }
+.dir-a .sect-meta { font: 400 10px 'Departure Mono'; letter-spacing: .1px; text-transform: uppercase; color: #A9D6CE; }
+.dir-a .rank { margin-top: 5px; }
+.dir-a .rank-row { display: flex; align-items: center; gap: 9px; padding: 6px 0; }
+.dir-a .rank-row + .rank-row { border-top: 1px solid rgba(202, 247, 226, .12); }
+.dir-a .rank-i { width: 14px; font: 400 11px 'Departure Mono'; color: #A9D6CE; }
+.dir-a .rank-row .bezel { width: 38px; height: 38px; }
+.dir-a .rank-main { flex: 1; min-width: 0; }
+.dir-a .rank-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.dir-a .rank-name { font: 700 15.5px/1.12 'M PLUS 1'; color: #F1FFFA; letter-spacing: -.01em; }
+.dir-a .rank-type { font: 400 10px/1.2 'Departure Mono'; letter-spacing: .2px; text-transform: uppercase; color: #8FC2BA; }
+.dir-a .rank-n { width: 32px; text-align: right; font: 700 20px 'DSEG7 Classic'; color: #FCBF49; }
+.dir-a .sect { margin-top: 4px; }
+.dir-a .list-row { display: flex; align-items: center; gap: 9px; padding: 5px 0; }
+.dir-a .list-row .bezel { width: 30px; height: 30px; }
+.dir-a .lr-mono { background: #0C3443; font: 700 15px 'M PLUS 1'; color: #FCBF49; }
+.dir-a .lr-name { flex: 1; font: 500 14px 'M PLUS 1'; color: #EAFBF6; }
+.dir-a .lr-days { font: 600 11px 'M PLUS 1'; color: #FCBF49; white-space: nowrap; }
+.dir-a .lr-days b { font: 700 15px 'DSEG7 Classic'; margin-right: 3px; }
+.dir-a .sell { background: #7F557D; border-radius: 11px; padding: 9px 12px 8px; margin-top: 10px; }
+.dir-a .sell .sect-head { margin-top: 0; }
+.dir-a .sell .sect-head h2, .dir-a .sell .sect-head h3 { color: #FCFFFD; }
+.dir-a .sell .sect-meta { color: #F0E2F2; }
+.dir-a .sell .list-row { padding: 6px 0 0; }
+.dir-a .sell .lr-mono { background: #0C3443; color: #FCBF49; }
+.dir-a .sell .lr-name { color: #FFFFFF; }
+.dir-a .sell .lr-days { color: #CAF7E2; }
+.dir-a .insight { margin: 8px 0 0; padding-top: 7px; border-top: 1px solid rgba(202, 247, 226, .2); font: 400 13px/1.45 'M PLUS 1'; color: #A9D6CE; }
+
+/* aside */
+.dir-a .panel { background: #0C2731; border: 1px solid rgba(202, 247, 226, .14); }
+.dir-a .panel-h { font: 400 10px 'Departure Mono'; letter-spacing: .5px; text-transform: uppercase; color: #58B09C; }
+.dir-a .wordmark { font: 400 30px/1 'Michroma'; color: #F1FFFA; letter-spacing: 0; white-space: nowrap; }
+.dir-a .tagline { margin-top: 8px; font: 400 10px 'Departure Mono'; letter-spacing: .5px; text-transform: uppercase; color: #8FBDB8; }
+.dir-a .icon-tile { background: #114B5F; border: 1px solid rgba(202, 247, 226, .28); }
+.dir-a .icon-tile.inv { background: #CAF7E2; border-color: #CAF7E2; }
+.dir-a .icons-row figcaption { font: 400 10px 'Departure Mono'; letter-spacing: .2px; text-transform: uppercase; color: #9CC7C2; }
+.dir-a .rationale { font: 400 13px/1.5 'M PLUS 1'; color: #BFE8DE; }
+.dir-a .chip { box-shadow: inset 0 0 0 1px rgba(202, 247, 226, .28); }
+.dir-a .sw-n { font: 600 13px 'M PLUS 1'; color: #F1FFFA; }
+.dir-a .sw-x { font: 400 10px 'Departure Mono'; color: #9CC7C2; }
+.dir-a .panel-note { font: 400 12px/1.5 'M PLUS 1'; color: #A9D6CE; }
+.dir-a .spec + .spec { border-top-color: rgba(202, 247, 226, .14); }
+.dir-a .spec-label { font: 500 10.5px 'M PLUS 1'; color: #9CC7C2; }
+.dir-a .sp-display { font: 700 25px/1.08 'M PLUS 1'; color: #F1FFFA; letter-spacing: -.02em; }
+.dir-a .sp-data { font: 400 11px/1.5 'Departure Mono'; color: #FCBF49; letter-spacing: .05em; }
+.dir-a .sp-body { font: 400 15px/1.45 'M PLUS 1'; color: #D9F4ED; }
+.dir-a .sp-label { font: 400 10px 'Departure Mono'; letter-spacing: .6px; text-transform: uppercase; color: #58B09C; }
+.dir-a .marker-key { border-top-color: rgba(202, 247, 226, .14); color: #A9D6CE; --bezel-color: rgba(202, 247, 226, .55); --mark-edge: #CAF7E2; }
+
+/* Keep the three phone frames even; screens grow if content needs more room. */
+.dir-a .phone { min-height: 902px; }
+.dir-a .screen { min-height: 882px; }
+
